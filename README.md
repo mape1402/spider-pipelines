@@ -2,7 +2,7 @@
 
 **Modular, flexible operation pipelines for .NET.**
 
-[![Build](https://github.com/mape1402/spider-pipelines/actions/workflows/build-and-release.yml/badge.svg)](https://github.com/mape1402/spider-pipelines/actions/workflows/build-and-release.yml)
+[![Build](https://github.com/mape1402/spider-pipelines/actions/workflows/library-verification.yml/badge.svg)](https://github.com/mape1402/spider-pipelines/actions/workflows/library-verification.yml)
 [![NuGet](https://img.shields.io/nuget/v/Spider.Pipelines.svg)](https://www.nuget.org/packages/Spider.Pipelines/)
 [![NuGet downloads](https://img.shields.io/nuget/dt/Spider.Pipelines.svg)](https://www.nuget.org/packages/Spider.Pipelines/)
 [![Coverage](https://img.shields.io/badge/coverage-99.11%25-brightgreen.svg)](tests)
